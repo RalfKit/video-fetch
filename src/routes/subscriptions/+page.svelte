@@ -233,8 +233,9 @@
 											name="enabled"
 											value={subscription.enabled ? 'false' : 'true'}
 										/>
-										<button class="btn btn-sm">{subscription.enabled ? 'Disable' : 'Enable'}</button
-										>
+										<button class="btn btn-sm">
+											{subscription.enabled ? 'Disable' : 'Enable'}
+										</button>
 									</form>
 									<form
 										method="POST"
